@@ -1,3 +1,4 @@
+import '../css/app.css'
 import Typed from 'typed.js';
 
 new Typed('#typing', {
